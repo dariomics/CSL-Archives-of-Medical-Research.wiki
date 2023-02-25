@@ -1,6 +1,6 @@
 Welcome to the CSL-Archives-of-Medical-Research wiki!
 
-This is the CSL file for automating the formatting of citations and bibliography for [Archives of Medical Research](https://www.sciencedirect.com/journal/archives-of-medical-research).
+This is the [CSL](https://citationstyles.org/) file for automating the formatting of citations and bibliography for [Archives of Medical Research](https://www.sciencedirect.com/journal/archives-of-medical-research).
 
 
 The file is based on https://github.com/citation-style-language/styles/blob/master/vancouver.csl 
